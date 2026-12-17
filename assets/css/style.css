@@ -1,0 +1,118 @@
+:root {
+    
+    /* colors */
+    --primary: #054C73;
+    --secondary: #F2F5FF;
+    --dark: #333333;
+    --light: #fff;
+    --text: #666666;
+    --footer-bg: #03344F;
+
+    /* typography */
+
+    --heading-1: 52px;
+    --heading-2: 32px;
+    --heading-3: 24px;
+    --subtitle: 20px;
+    --nav-link: 14px;
+
+    /* spacing */
+    --offset-y: 60px;
+
+}
+
+/* utils */
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin-inline: auto;
+}
+.flex {
+    display: flex;
+}
+.justify-between {
+    justify-content: space-between;
+}
+.justify-end {
+    justify-content: flex-end;
+}
+.align-center {
+    align-items: center;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+.uppercase {
+    text-transform: uppercase;
+}
+.bold {
+    font-weight: 700;
+}
+
+
+
+
+header {
+    padding-block: 40px;
+    font-size: var(--nav-link);
+    color: var(--dark);
+    font-weight: 500;
+    .wrapper {
+        .logo {
+
+        }
+        nav {
+            ul {
+                gap: 60px;
+                li {
+                    a {
+
+                    }
+                }
+            }
+        }
+    }
+}
+
+section.welcome {
+    padding-right: 90px;
+    padding-block: 155px;
+    background-image: url(../images/scandinavian-interior-mockup-wall-decal.png);
+    article {
+        max-width: 640px;
+        background-color: #DFE9F4;
+        padding: 40px;
+        border-radius: 10px;
+        span {
+            font-weight: 500;
+            color: var(--dark);
+            letter-spacing: 3px;
+        }
+        h1 {
+            margin-block: 20px;
+            color: var(--primary);
+            font-size: var(--heading-1);
+            line-height: 65px;
+            p {
+                color: inherit;
+                font-size: inherit;
+                line-height: inherit;
+            }
+        }
+        p {
+            margin-bottom: 30px;
+            color: var(--dark);
+            line-height: 39px;
+            font-size: 18px;
+        }
+        button {
+            color: var(--light);
+            background-color: var(--primary);
+            padding: 25px 72px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+        }
+    }
+}
